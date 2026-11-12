@@ -4,3 +4,10 @@
 *.typesafe.ai
 +.interactivebrokers.com
 +.githubusercontent.com
++.paypal.com
++.paypalobjects.com
++.paypal-corp.com
++.paypal-communication.com
++.paypal-mktg.com
++.braintreegateway.com
++.braintree-api.com
