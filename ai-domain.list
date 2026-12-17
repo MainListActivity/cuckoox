@@ -11,3 +11,4 @@
 +.paypal-mktg.com
 +.braintreegateway.com
 +.braintree-api.com
+*.amazonaws.com
