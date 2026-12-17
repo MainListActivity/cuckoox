@@ -12,3 +12,4 @@
 +.braintreegateway.com
 +.braintree-api.com
 *.amazonaws.com
+devin-public-attachments.s3.dualstack.us-west-2.amazonaws.com
